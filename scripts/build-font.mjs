@@ -9,7 +9,7 @@ import { METRICS, getAllGlyphDefs } from './glyphs.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
-const OUT_DIR = path.join(ROOT, 'dist', 'fonts');
+const OUT_DIR = path.join(ROOT, 'public', 'fonts');
 
 const KAPPA = 0.5522847498307936; // 4/3 * tan(pi/8) for exact cubic Bezier circles
 
