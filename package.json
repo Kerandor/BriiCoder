@@ -1,0 +1,16 @@
+{
+  "name": "briicoder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BriiCoder custom cipher font and translator web app",
+  "type": "module",
+  "scripts": {
+    "build:font": "node scripts/build-font.mjs"
+  },
+  "dependencies": {
+    "opentype.js": "^1.3.4",
+    "pathkit-wasm": "^1.0.0",
+    "svg2ttf": "^6.0.3",
+    "wawoff2": "^2.0.1"
+  }
+}
