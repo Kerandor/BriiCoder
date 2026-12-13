@@ -1,0 +1,11 @@
+// Cloudflare Workers Static Assets config.
+// BriiCoder is fully static: Cloudflare serves whatever `npm run build` outputs to ./dist.
+{
+  "$schema": "https://raw.githubusercontent.com/cloudflare/workers-sdk/main/packages/wrangler/config-schema.json",
+  "name": "briicoder",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}

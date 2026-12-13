@@ -36,8 +36,13 @@ npm run build:font
 
 This regenerates `public/fonts/BriiCoder-Regular.{ttf,otf,woff2,svg}` automatically.
 
-## Deploying to Cloudflare Pages or Vercel
+## Deploying to Cloudflare Workers Static Assets ($0/mo)
 
-- **Build command**: `npm run build`
-- **Output directory**: `dist`
-- No environment variables or backend required!
+`wrangler.jsonc` and `public/_headers` are already configured:
+
+1. In the **Cloudflare Dashboard**, go to **Workers & Pages → Create → Import a repository**.
+2. Select **`Kerandor/BriiCoder`** (`main` branch).
+3. Set **Build command** to `npm run build` and **Deploy command** to `npx wrangler deploy`.
+4. Click **Save and Deploy** — Cloudflare automatically builds and serves `./dist` with immutable font caching.
+
+*(Also works out of the box on Vercel: `npm run build` → `dist`.)*
